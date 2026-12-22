@@ -1,4 +1,4 @@
-"""Compute the dictionary-based sentiment scores used in the prediction comparison (Section 4.3).
+"""Compute the dictionary-based sentiment scores used in the prediction comparison (Section 4.2.2).
 
   news_headline_tone     (positive - negative) / (positive + negative) words in the
                          Kabutan headlines of the 30 days before the announcement (-1..1)

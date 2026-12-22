@@ -1,4 +1,4 @@
-"""Compute the measures of market attention used in Section 5 (attention).
+"""Compute the measures of market attention used in robustness_attention.py (not reported in the thesis).
 
   kabutan_articles_30_days_before        Kabutan headlines naming the target in the 30 days before the announcement
   kabutan_articles_7_days_after          the same from the announcement day to 7 days after
